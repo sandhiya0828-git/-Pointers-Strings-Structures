@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    int num = 10;
+    int *ptr = &num;
+
+    printf("Value of num: %d\n", num);
+    printf("Address of num: %p\n", &num);
+    printf("Pointer value (address): %p\n", ptr);
+    printf("Value using pointer: %d\n", *ptr);
+
+    return 0;
+}
